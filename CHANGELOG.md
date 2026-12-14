@@ -1,5 +1,16 @@
 # Roster changelog
 
+## 0.3.0 (4) — 2026-12-13
+
+### New
+
+- A Codex thread that works in another worktree now appears on that worktree's page too, marked "Attached", and keeps that worktree from looking idle. Its pull requests appear in that worktree's Pull requests group. It still counts as one session in counts and search.
+- Codex sessions show who started them. Threads another agent created have an "Agent" badge, ones handed off from ChatGPT have a "From ChatGPT" badge, and Session details has a "Started by" row.
+
+### Fixed
+
+- Codex threads started by another agent or handed off from ChatGPT were hidden like subagents. They now appear in Roster.
+
 ## 0.2.0 (3) — 2026-12-13
 
 ### New
