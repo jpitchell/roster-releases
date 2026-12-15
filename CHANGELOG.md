@@ -1,5 +1,17 @@
 # Roster changelog
 
+## 0.6.0 (8) — 2026-12-14
+
+### New
+
+- When you scroll up in a transcript, a round arrow button appears at the bottom of the
+  panel. Click it to jump to the latest entry. It goes away once you reach the end.
+
+### Fixed
+
+- In a long transcript, ⌘↓ and following new entries now reach the very end. Before, they
+  could stop a little short, and the transcript would then stop following new entries.
+
 ## 0.5.1 (7) — 2026-12-14
 
 ### Improved
