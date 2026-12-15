@@ -1,5 +1,19 @@
 # Roster changelog
 
+## 0.5.0 (6) — 2026-12-14
+
+### New
+
+- An open transcript now updates on its own when its session changes. If you're reading
+  further up, your place is kept; if you're at the bottom, it follows new entries. The
+  "Updated — Reload" button is gone.
+
+### Improved
+
+- While Roster indexes session contents at launch, the footer shows a progress bar with how
+  many sessions have been read out of the total.
+- Earlier entries you loaded with "Load more" stay loaded when a transcript refreshes.
+
 ## 0.4.0 (5) — 2026-12-14
 
 ### Improved

@@ -6,6 +6,27 @@
         <description>Roster updates</description>
         <language>en</language>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Mon, 14 Dec 2026 18:09:09 -0800</pubDate>
+            <link>https://github.com/jpitchell/roster-releases</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+
+- An open transcript now updates on its own when its session changes. If you're reading
+  further up, your place is kept; if you're at the bottom, it follows new entries. The
+  "Updated — Reload" button is gone.
+
+### Improved
+
+- While Roster indexes session contents at launch, the footer shows a progress bar with how
+  many sessions have been read out of the total.
+- Earlier entries you loaded with "Load more" stay loaded when a transcript refreshes.
+]]></description>
+            <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.5.0/Roster-0.5.0.zip" length="16243810" type="application/octet-stream" sparkle:edSignature="WfQRRVaovpDrkieGg/fqszEuzYEHlfpCRagzl4acGAlL7EN552gDozjgFJcEjPB5yBVCMh4IAyM0Zb30A5QxAg=="/>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Mon, 14 Dec 2026 16:57:07 -0800</pubDate>
             <link>https://github.com/jpitchell/roster-releases</link>
