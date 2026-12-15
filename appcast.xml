@@ -6,6 +6,20 @@
         <description>Roster updates</description>
         <language>en</language>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Mon, 14 Dec 2026 16:57:07 -0800</pubDate>
+            <link>https://github.com/jpitchell/roster-releases</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Switching back to Roster shows session changes almost at once. Sessions now update first and Git status follows, instead of the whole list waiting for Git.
+- Roster keeps the list current while it is in the background. A session change appears within a few seconds, and a new or removed worktree within about a minute, so the list is usually up to date before you switch back. Git status, such as branch state and local changes, still refreshes only when Roster is in front.
+]]></description>
+            <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.4.0/Roster-0.4.0.zip" length="16262283" type="application/octet-stream" sparkle:edSignature="ba5WrJGtCutQf550lbvAujrOfF8CfHdAuOyboNm8pj3HWoqieeKK/dqpVYjDP7l2So6lEGL4PmNxc77vBHvEBg=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Sun, 13 Dec 2026 21:37:17 -0800</pubDate>
             <link>https://github.com/jpitchell/roster-releases</link>

@@ -1,5 +1,12 @@
 # Roster changelog
 
+## 0.4.0 (5) — 2026-12-14
+
+### Improved
+
+- Switching back to Roster shows session changes almost at once. Sessions now update first and Git status follows, instead of the whole list waiting for Git.
+- Roster keeps the list current while it is in the background. A session change appears within a few seconds, and a new or removed worktree within about a minute, so the list is usually up to date before you switch back. Git status, such as branch state and local changes, still refreshes only when Roster is in front.
+
 ## 0.3.0 (4) — 2026-12-13
 
 ### New
