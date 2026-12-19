@@ -1,5 +1,15 @@
 # Roster changelog
 
+## 0.7.0 (9) — 2026-12-19
+
+### New
+
+- Index local Google Antigravity Desktop and `agy` CLI sessions alongside Claude and Codex, attaching each session to its Git worktree (and marking secondary worktrees as Attached for multi-workspace sessions).
+- View full Antigravity transcripts in the transcript viewer—with grouped tool calls, command runs, file edits, and session details—and include Antigravity transcripts in opt-in in-memory content search.
+- Resume Antigravity CLI sessions in Terminal with `agy --conversation`. Antigravity Desktop sessions stay listed with a note that Desktop doesn't support opening a conversation by link yet.
+- Label non-main worktrees under `~/.gemini/antigravity/worktrees` as Created by Antigravity in Cleanup.
+- Expose Antigravity Desktop and CLI sessions as read-only history through Local Session Sharing MCP (linked session messaging for Antigravity is not yet supported).
+
 ## 0.6.0 (8) — 2026-12-14
 
 ### New

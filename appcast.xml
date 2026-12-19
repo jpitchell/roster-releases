@@ -6,6 +6,23 @@
         <description>Roster updates</description>
         <language>en</language>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Sat, 19 Dec 2026 14:40:18 -0800</pubDate>
+            <link>https://github.com/jpitchell/roster-releases</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+
+- Index local Google Antigravity Desktop and `agy` CLI sessions alongside Claude and Codex, attaching each session to its Git worktree (and marking secondary worktrees as Attached for multi-workspace sessions).
+- View full Antigravity transcripts in the transcript viewer—with grouped tool calls, command runs, file edits, and session details—and include Antigravity transcripts in opt-in in-memory content search.
+- Resume Antigravity CLI sessions in Terminal with `agy --conversation`. Antigravity Desktop sessions stay listed with a note that Desktop doesn't support opening a conversation by link yet.
+- Label non-main worktrees under `~/.gemini/antigravity/worktrees` as Created by Antigravity in Cleanup.
+- Expose Antigravity Desktop and CLI sessions as read-only history through Local Session Sharing MCP (linked session messaging for Antigravity is not yet supported).
+]]></description>
+            <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.7.0/Roster-0.7.0.zip" length="16519208" type="application/octet-stream" sparkle:edSignature="AtDpZ8CO50R8T1Xr9XLbMzy99tVak0Kwxj82tQVnOt9DmT1t4UHvcXhGKl452t9L2BfdxX3bvD7QkKgn38dBDQ=="/>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Mon, 14 Dec 2026 21:24:38 -0800</pubDate>
             <link>https://github.com/jpitchell/roster-releases</link>
