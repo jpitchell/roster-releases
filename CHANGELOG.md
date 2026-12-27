@@ -1,5 +1,36 @@
 # Roster changelog
 
+## 0.8.0 (10) — 2026-12-26
+
+### New
+
+- The Collaboration page has a new design. Link requests and messages that may not have arrived appear at the top under Needs You, each linked group has its own card, and selecting a message shows its details.
+- The menu bar shows what needs you and the state of each linked group.
+- Linked sessions can hold threaded conversations. An agent can ask for a reply, wait for it and get the right answer to each question, even when replies arrive out of order.
+- Agents can look for sessions across all of a project's worktrees, not just the current one.
+- Turn on Live Session Integration to let a Claude Code CLI session pick up a waiting message when it finishes a turn. It's off by default, and you install the hooks yourself.
+- Turn on Capture Codex Replies to send a Codex session's final answer back to the linked session that asked for it. It's off by default and needs Codex 0.167.1 or later.
+
+### Improved
+
+- Notifications about link requests and paused groups are clearer, and clicking one opens the matching item.
+- Session Sharing settings are shorter, with setup steps you can expand and one-click copy buttons.
+- Remove Worktree warns you about ignored files it would also delete, such as `.env`.
+- Roster warns you when Claude Desktop's Worktree switch could start a new session on another branch.
+
+### Fixed
+
+- Remove Worktree no longer deletes files that Git was set to hide, or changes you made after confirming.
+- You can continue a session from a worktree it's attached to. If Roster can't continue a session, it now says why.
+- A linked session that becomes unavailable no longer blocks messages from the others.
+- Search indexing no longer freezes Roster at launch.
+- Fixed a rare crash while running Git commands.
+
+### After updating
+
+- If you use linked sessions, copy the Roster skill again from Settings > Session Sharing. Then start new Claude and Codex sessions so they load the new tools.
+- If you turn on Live Session Integration, run the approval command shown in Settings and choose Always Allow when macOS asks about `roster-hook`.
+
 ## 0.7.0 (9) — 2026-12-19
 
 ### New
