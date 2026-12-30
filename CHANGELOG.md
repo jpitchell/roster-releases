@@ -1,5 +1,34 @@
 # Roster changelog
 
+## 0.10.0 (12) — 2026-12-30
+
+### New
+
+- Let a Claude Code session hand work to a Claude or Codex worker and get the answer back in the same conversation. A worker is a normal session, in its own worktree by default, that can edit files and run commands without asking you. Workers are off until you turn on Worker Execution, which first shows what they can do. Codex sessions can't ask for workers.
+- Use Session Sharing from Antigravity. One Install button in Settings connects both Antigravity Desktop and the `agy` command.
+- Link Antigravity sessions with Claude and Codex sessions so they can message each other. You still approve every link.
+- Open worktrees and resume sessions in Rex. Choose it in Settings > General > Terminal.
+
+### Improved
+
+- A Claude session now appears on every worktree it worked in, marked Attached, not just the one it's stored under. Remove Worktree counts those sessions too.
+- If Codex is waiting for you to approve Roster's hooks, Check Setup now says so and tells you where to do it.
+- You can leave a message open on the Collaboration page while other sessions keep updating and receiving messages.
+
+### Fixed
+
+- With a long Claude history, sharing now reads your most recent sessions first, so an active session is less likely to be missed.
+- Agents can find sessions for a worktree when its path goes through a link, such as `/tmp`.
+- Antigravity messages show only what you typed, without extra tags.
+- A linked session no longer shows as Listening after its listener has stopped.
+
+### After updating
+
+- If you use linked sessions, click Update for the Roster skill in Settings > Session Sharing. Then start new sessions so they load it.
+- To use Antigravity, click Install next to Antigravity in Settings > Session Sharing, then start a new conversation. In Antigravity Desktop, Roster's tools may not appear until your second message.
+- To use workers, open Collaboration, click Show Steps to add Roster's entries to Claude Code, then click Turn On. Start a new Claude Code session afterward.
+- If macOS asks whether `roster-mcp-bridge` may use the Keychain, choose Always Allow. Antigravity needs it to connect.
+
 ## 0.9.0 (11) — 2026-12-28
 
 ### New
