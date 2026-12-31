@@ -1,5 +1,22 @@
 # Roster changelog
 
+## 0.11.0 (13) — 2026-12-31
+
+### New
+
+- An agent can ask to link its session with up to 8 others at once, and you approve the whole list with one click. Ask the session that coordinates the work to link the others, instead of pasting a prompt into each one.
+
+### Improved
+
+- A link request lists every session and says which group it creates or changes before you approve it.
+- The notification for a request with several sessions opens the full list for review. You approve it in Roster.
+- Linking the requested sessions yourself also answers the request.
+- In a linked group, replies now appear under the request they answer, with their own status and time.
+
+### After updating
+
+- If you use linked sessions, click Update for the Roster skill in Settings > Session Sharing. Then start new sessions so they load it.
+
 ## 0.10.0 (12) — 2026-12-30
 
 ### New
