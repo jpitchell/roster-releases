@@ -6,6 +6,29 @@
         <description>Roster updates</description>
         <language>en</language>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Sat, 02 Jan 2027 10:55:22 -0800</pubDate>
+            <link>https://github.com/jpitchell/roster-releases</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Improved
+
+- In a linked group, messages from earlier days now show the date as well as the time.
+- A request that nobody answers within 24 hours now shows as expired. Before, it still said it was waiting for an answer.
+
+### Fixed
+
+- Linked sessions stay linked, but a conversation between them expires after 24 hours without a message. An agent that replies to an expired one is now told that, and how to start a new one. Before, it was told that the session wasn't available.
+- When Roster refuses a linked message, the agent is told that it wasn't sent. If a message may already have gone out, the agent is told not to send it again as a new one.
+
+### After updating
+
+- If you use linked sessions, click Update for the Roster skill in Settings > Session Sharing. Then start new sessions so they load it.
+]]></description>
+            <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.11.1/Roster-0.11.1.zip" length="20909216" type="application/octet-stream" sparkle:edSignature="8bdD5n/7YtGUh0N87btw/ghhMb8zs46gzMD+ZhFsNpLdvObazXepF6uIuUC1UCInbv/yTtngxbK8ZGOczz3LBg=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Thu, 31 Dec 2026 10:15:54 -0800</pubDate>
             <link>https://github.com/jpitchell/roster-releases</link>
@@ -263,19 +286,6 @@
 - Claude Code terminal sessions no longer show "Untitled session" when the title appears late in the transcript, and titles Claude Code revises or you rename now update in Roster.
 ]]></description>
             <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.2.0/Roster-0.2.0.zip" length="16003487" type="application/octet-stream" sparkle:edSignature="LBpruTXrwHkzuRac58Br3ijWY/tWoSWvpPzQjS1GQcGH6Bu9b2BRy6QYp/1+5kRMTliN/8NZQOk2iyiMVs61Dg=="/>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Sat, 14 Nov 2026 13:33:18 -0800</pubDate>
-            <link>https://github.com/jpitchell/roster-releases</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Improved
-
-- The sidebar now marks each project's main worktree with a house icon and "Main" before its details, so you can tell it apart without opening it.
-]]></description>
-            <enclosure url="https://github.com/jpitchell/roster-releases/releases/download/v0.1.1/Roster-0.1.1.zip" length="15907970" type="application/octet-stream" sparkle:edSignature="RY3k+6kqF3XoYpvnTLYc0tZS7Bjq6D5C57SVWcyAI80kKLafjoNlWNqNMkuy5V+4YGWeeoTft6TttwrOl3ybBw=="/>
         </item>
     </channel>
 </rss>
